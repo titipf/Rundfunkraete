@@ -2,7 +2,7 @@
 Codebuch Stand 06.12.2026
 
 ## Ursprung und Datenerhebung
-Die Daten bilden die aggregierten Entsendungsstrukturen von Mitgliedern der Rundfunkräte nach Organisationskategorien ab. 
+Die Daten bilden die Entsendungsstrukturen von Mitgliedern der Rundfunkräte nach Organisationskategorien ab. 
 
 Das Netzwerk ist ein *ungerichtetes, two-mode Netzwerk* (Verknüpfung zwischen Kategorien von Entsendeorganisationen und den jeweiligen Rundfunkräten).
 
