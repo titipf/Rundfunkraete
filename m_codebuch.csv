@@ -1,0 +1,15 @@
+,
+"Im Codebuch definieren Sie, wie und nach welchen Kriterien erfasst werden.",
+Achtung: das Codebuch wird immer als eigene Datei in Github gesetzt. Beispiel siehe hier.,
+Wert,Kommentar
+edgelist,Grundregel: Die Edgelist darf pro Spalte immer nur einen Wert enthalten. Bis auf die ID idealerweise numerisch codiert (als Zahl).
+from,"definiert den Sender in gerichteten Netzwerken. Entspricht ID in der Nodelist. Keine Sonderzeichen, nur ein Wort"
+to ,"definiert den Empfänger in ungerichteten Netzwerken. Entspricht ID in der Nodelist. Keine Sonderzeichen, etc. "
+weight,"Anzahl der Rundfunkratmitglieder, die von einer Organisationskategorie (z.B. ""Gewerkschaften"") in einen Rundfunkrat entsandt wurden. "
+,
+nodelist,Grundregel: die IDs der Nodelist müssen mit den IDs der Edgelist komplett übereinstimmen. Ausprägungen der Attribute in der Regel numerisch definieren.
+id,"eindeutige Identifikation jedes einzelnen Knotens (vertex), der erfasst wird.  z. B. Jens Spahn = jespahn; SPD = spd, Ver.di = verdi"
+oberkategorie,Oberkategorie; für type 1 gilt: rundfunkrat; für  type 2 gilt: gesellschaftlich oder staatsnah
+auspraegungen,"Entsendeorganisationsbeispiele, die pro Kategorie (id) zusammengefasst wurden"
+type,"relevant bei two-mode Netzwerken, um die Unterscheidung zwischen z.B. Akteur und Event zu berechnen. (1 = Rundfunkrat, 2 = Kategorie für Entsendeorganisationen)"
+NA,"definiert fehlende Werte, bei der Datenerhebung das Feld einfach leer lassen, R rechnet NAs (missing values) automatisch raus.."
