@@ -9,6 +9,10 @@ Datenerhebung für ein Netzwerkanalyse-Projekt zu den Rundfunkräten.
 * `nodelist.csv` – Nodelist
 * `edgelist.csv` – Edgelist
 * `codebuch.md` – Codebuch
+sowie
+* `m_nodelist.csv` – Nodelist Netzwerk M
+* `m_edgelist.csv` – Edgelist Netzwerk M
+* `m_codebuch.md` – Codebuch Netzwerk M
 
 ## Datengrundlage und Aktualität
 
